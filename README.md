@@ -5,11 +5,11 @@
 <img align="right" src="https://media.giphy.com/media/ao9DUiTKH60XS/giphy.gif" width="300" />
 
 <table align="left">
-<p>📱   My name is Júlia, I'm 21 years old, and São Paulo is my hometown.</p>
-<p>💻   My focus is on Front-End development and my favorite techs are ReactJS and React Native.</p>
-<p>🎓   Mechatronics Engineering student.</p>
-<p>🚀   I'm currently learning more about Redux.</p>
-<p>💬   Feel free to contact me to ask anything. I'll be happy to help.</p>
+<p>🎓 I'm a Mechatronics Engineer from São Paulo, Brazil.</p>
+<p>💻 My current focus is Artificial Intelligence and Software Development.</p>
+<p>🚀 My favorite technologies include Python, React, React Native, and TypeScript.</p>
+<p>🌱 I enjoy exploring new technologies and developing personal projects.</p>
+<p>💬 Feel free to connect with me!</p>
 </table>
 
 <br>
